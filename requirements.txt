@@ -1,0 +1,5 @@
+opencv-python
+face-recognition
+ultralytics
+numpy
+ollama
